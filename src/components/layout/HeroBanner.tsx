@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { PORTAL_ASSETS } from '../../data/assets'
 import type { HeroBannerProps } from '../../types'
+import { PortalLogo } from './PortalLogo'
 
 export function HeroBanner({ content }: HeroBannerProps) {
     const [activeIndex, setActiveIndex] = useState<number>(0)
@@ -34,13 +35,9 @@ export function HeroBanner({ content }: HeroBannerProps) {
             {/* Logo & Bank Title */}
             <div className='relative z-10 h-full flex items-center px-5 sm:px-8'>
                 <div className='flex items-center gap-4'>
-                    <img
-                        src={PORTAL_ASSETS.govLogo}
-                        alt='Government of Bangladesh Logo'
-                        className='w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white/95 p-0.5 shadow-md shrink-0 object-contain'
-                    />
+                    <PortalLogo />
                     <div className='text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.85)]'>
-                        <h1 className='text-lg sm:text-3xl font-bold leading-tight mb-5'>
+                        <h1 className='text-lg sm:text-3xl font-bold leading-tight mb-4'>
                             {content.title}
                         </h1>
                         <p className='text-sm sm:text-xl text-white/95 mt-0.5'>

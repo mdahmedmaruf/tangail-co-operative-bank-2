@@ -10,7 +10,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             langToggleLabel: 'বাংলা',
         },
         hero: {
-            title: 'Bangladesh Samabaya Bank Limited',
+            title: 'Tangail Central Co-operative Bank Ltd.',
             subtitle: "Government of the People's Republic of Bangladesh",
             tagline: 'সমবায় অঙ্গনের শীর্ষ আর্থিক প্রতিষ্ঠান',
         },
@@ -336,7 +336,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             mapUrl: 'https://www.google.com/maps/place/24%C2%B014%2758.8%22N+89%C2%B054%2755.0%22E/@24.249664,89.91527,17z',
         },
         documentary: {
-            title: 'Documentary of Bangladesh Samabaya Bank Ltd.',
+            title: 'Documentary of Tangail Central Co-operative Bank Ltd.',
             href: '#documentary',
             showAllLabel: 'Show All',
             showAllHref: '#all-documentaries',
@@ -575,7 +575,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             langToggleLabel: 'English',
         },
         hero: {
-            title: 'বাংলাদেশ সমবায় ব্যাংক লিমিটেড',
+            title: 'টাঙ্গাইল কেন্দ্রীয় সমবায় ব্যাংক লিঃ',
             subtitle: 'গণপ্রজাতন্ত্রী বাংলাদেশ সরকার',
         },
         navMoreLabel: 'আরও',
@@ -900,7 +900,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             mapUrl: 'https://www.google.com/maps/place/24%C2%B014%2758.8%22N+89%C2%B054%2755.0%22E/@24.249664,89.91527,17z',
         },
         documentary: {
-            title: 'বাংলাদেশ সমবায় ব্যাংক লিমিটেড-এর প্রামাণ্যচিত্র',
+            title: 'টাঙ্গাইল কেন্দ্রীয় সমবায় ব্যাংক লিমিটেড-এর প্রামাণ্যচিত্র',
             href: '#documentary',
             showAllLabel: 'সব দেখুন',
             showAllHref: '#all-documentaries',
