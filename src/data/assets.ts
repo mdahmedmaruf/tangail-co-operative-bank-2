@@ -24,8 +24,7 @@ export const PORTAL_ASSETS: PortalAssets = {
         registrar: '/images/registrar.jpeg',
         chairman: '/images/rahela-zakir.jpg',
         viceChairman: '/images/toufika-rashid.jpg',
-        officerInCharge:
-            'https://placehold.co/180x210/e5e7eb/374151?text=Officer-in-Charge',
+        officerInCharge: '/images/shahidul-islam.jpg',
     },
     serviceIcons: {
         about: '/images/services/about.png',
