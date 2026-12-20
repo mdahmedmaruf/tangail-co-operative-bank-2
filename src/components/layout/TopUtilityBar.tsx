@@ -1,4 +1,4 @@
-import { FaGlobe, FaPhoneAlt, FaSearch } from 'react-icons/fa'
+import { FaGlobe, FaSearch } from 'react-icons/fa'
 import type { TopUtilityBarProps } from '../../types'
 
 export function TopUtilityBar({
@@ -8,16 +8,15 @@ export function TopUtilityBar({
     return (
         <div className='bg-primary-dark text-white text-xs px-4 py-3'>
             <div className='flex flex-wrap items-center justify-between gap-2'>
-                {/* Left: Phone Number */}
-                <div className='flex items-center gap-2'>
+                {/* Left: Bangladesh National Portal Link */}
+                <div className='flex items-center'>
                     <a
-                        href={content.phoneHref}
-                        className='inline-flex items-center gap-1.5 font-medium tracking-wide text-white hover:text-white/85 transition-colors whitespace-nowrap'
+                        href={content.portalUrl}
+                        target='_blank'
+                        rel='noopener noreferrer'
+                        className='font-medium tracking-wide text-white hover:underline whitespace-nowrap'
                     >
-                        <FaPhoneAlt className='w-3 h-3 shrink-0' />
-                        <span>
-                            {content.phoneLabel} {content.phoneDisplay}
-                        </span>
+                        {content.portalTitle}
                     </a>
                 </div>
 

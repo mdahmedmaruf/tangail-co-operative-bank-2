@@ -4,6 +4,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
     en: {
         topBar: {
             portalTitle: 'Bangladesh National Portal',
+            portalUrl: 'https://bangladesh.gov.bd/',
             officeTypeLabel: 'Office Type',
             goButton: 'Go',
             searchPlaceholder: 'Search...',
@@ -175,7 +176,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 },
                 {
                     id: 'n3',
-                    title: 'Office Order (Dated: 27.02.2025)',
+                    title: 'Office Order',
                     date: '27-02-2025',
                     tag: 'Common',
                     href: '#notice-3',
@@ -673,6 +674,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
     bn: {
         topBar: {
             portalTitle: 'বাংলাদেশ জাতীয় তথ্য বাতায়ন',
+            portalUrl: 'https://bangladesh.gov.bd/',
             officeTypeLabel: 'অফিসের ধরন',
             goButton: 'যান',
             searchPlaceholder: 'খুঁজুন...',
@@ -843,7 +845,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 },
                 {
                     id: 'n3',
-                    title: 'অফিস আদেশ (তারিখ: ২৭.০২.২০২৫)',
+                    title: 'অফিস আদেশ',
                     date: '২৭-০২-২০২৫',
                     tag: 'সাধারণ',
                     href: '#notice-3',

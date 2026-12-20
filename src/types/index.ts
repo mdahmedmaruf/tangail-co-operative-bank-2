@@ -83,7 +83,6 @@ export interface EmergencyContactItem {
 
 export interface PortalContent {
     topBar: {
-        portalTitle: string
         officeTypeLabel: string
         goButton: string
         searchPlaceholder: string
@@ -91,6 +90,8 @@ export interface PortalContent {
         phoneLabel: string
         phoneDisplay: string
         phoneHref: string
+        portalTitle: string
+        portalUrl: string
     }
     hero: {
         title: string
