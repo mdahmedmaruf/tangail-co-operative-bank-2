@@ -3,7 +3,6 @@ import { DocumentarySection } from '../components/home/DocumentarySection'
 import { LocationMap } from '../components/home/LocationMap'
 import { NoticeBoard } from '../components/home/NoticeBoard'
 import { ServiceCardsGrid } from '../components/home/ServiceCardsGrid'
-import { VideoGallery } from '../components/home/VideoGallery'
 import type { PortalOutletContext } from '../types'
 
 export function HomePage() {
@@ -20,7 +19,7 @@ export function HomePage() {
                 allServicesLabel={content.allServicesLabel}
                 lessServicesLabel={content.lessServicesLabel}
             />
-            <VideoGallery videoGallery={content.videoGallery} />
+            {/* <VideoGallery videoGallery={content.videoGallery} /> */}
             <LocationMap data={content.locationMap} />
             <DocumentarySection data={content.documentary} />
         </>

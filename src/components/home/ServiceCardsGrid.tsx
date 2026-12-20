@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa6'
+import { Link } from 'react-router'
 import { PORTAL_ASSETS } from '../../data/assets'
 import type { ServiceCardsGridProps } from '../../types'
 
@@ -47,13 +48,23 @@ export function ServiceCardsGrid({
                         <ul className='space-y-1.5 pl-1'>
                             {card.links.map((link) => (
                                 <li key={link.label}>
-                                    <a
-                                        href={link.href}
-                                        className='group flex items-start gap-2.5 text-sm text-[#333333] hover:text-primary-bg hover:underline transition-colors'
-                                    >
-                                        <span className='w-2 h-2 rounded-full bg-[#5c6873] group-hover:bg-primary-bg shrink-0 mt-1.5' />
-                                        <span>{link.label}</span>
-                                    </a>
+                                    {link.href.startsWith('/') ? (
+                                        <Link
+                                            to={link.href}
+                                            className='group flex items-start gap-2.5 text-sm text-[#333333] hover:text-primary-bg hover:underline transition-colors'
+                                        >
+                                            <span className='w-2 h-2 rounded-full bg-[#5c6873] group-hover:bg-primary-bg shrink-0 mt-1.5' />
+                                            <span>{link.label}</span>
+                                        </Link>
+                                    ) : (
+                                        <a
+                                            href={link.href}
+                                            className='group flex items-start gap-2.5 text-sm text-[#333333] hover:text-primary-bg hover:underline transition-colors'
+                                        >
+                                            <span className='w-2 h-2 rounded-full bg-[#5c6873] group-hover:bg-primary-bg shrink-0 mt-1.5' />
+                                            <span>{link.label}</span>
+                                        </a>
+                                    )}
                                 </li>
                             ))}
                         </ul>

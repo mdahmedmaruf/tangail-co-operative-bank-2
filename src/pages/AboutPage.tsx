@@ -169,7 +169,7 @@ export function AboutPage() {
             {/* Section 4.2: Background of Establishment */}
             <section className='space-y-3 pt-2'>
                 <div className='text-center'>
-                    <h2 className='inline-block text-lg font-bold text-[#0056b3] border-b-2 border-[#0056b3] pb-0.5'>
+                    <h2 className='inline-block text-lg font-bold text-primary-bg border-b-2 border-primary-bg pb-0.5'>
                         {aboutPage.backgroundTitle}
                     </h2>
                 </div>

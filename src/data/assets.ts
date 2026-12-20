@@ -2,10 +2,10 @@ import type { PortalAssets } from '../types'
 
 export const PORTAL_ASSETS: PortalAssets = {
     heroSlides: [
-        '/images/hero-1.gif',
-        '/images/hero-2.gif',
-        '/images/hero-3.jpg',
-        '/images/hero-4.jpg',
+        '/images/hero-1.jpeg',
+        '/images/hero-2.jpeg',
+        '/images/hero-3.jpeg',
+        '/images/hero-4.jpeg',
     ],
     govLogo: '/images/logo.png',
     locationMap:
@@ -22,6 +22,7 @@ export const PORTAL_ASSETS: PortalAssets = {
         stateMinister: '/images/state-minister.jpeg',
         secretary: '/images/secretary.jpeg',
         registrar: '/images/registrar.jpeg',
+        jointRegistrar: '/images/abdul-wahed.jpeg',
         chairman: '/images/rahela-zakir.jpg',
         viceChairman: '/images/toufika-rashid.jpg',
         officerInCharge: '/images/shahidul-islam.jpg',

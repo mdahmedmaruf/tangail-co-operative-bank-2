@@ -57,6 +57,7 @@ export interface OfficialProfile {
         | 'stateMinister'
         | 'secretary'
         | 'registrar'
+        | 'jointRegistrar'
         | 'chairman'
         | 'viceChairman'
         | 'officerInCharge'

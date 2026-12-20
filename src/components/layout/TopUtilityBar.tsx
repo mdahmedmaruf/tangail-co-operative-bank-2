@@ -10,9 +10,9 @@ export function TopUtilityBar({
             <div className='flex flex-wrap items-center justify-between gap-2'>
                 {/* Left: Portal Title + Office Type Selector */}
                 <div className='flex flex-wrap items-center gap-2'>
-                    <span className='font-medium tracking-wide whitespace-nowrap'>
+                    {/* <span className='font-medium tracking-wide whitespace-nowrap'>
                         {content.portalTitle}
-                    </span>
+                    </span> */}
 
                     {/* <div className='hidden sm:flex items-center gap-1 ml-2'>
                         <select
