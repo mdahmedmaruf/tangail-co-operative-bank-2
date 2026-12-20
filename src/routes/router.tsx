@@ -3,6 +3,7 @@ import { RootLayout } from '../layouts/RootLayout'
 import { AboutPage } from '../pages/AboutPage'
 import { ContactPage } from '../pages/ContactPage'
 import { HomePage } from '../pages/HomePage'
+import { ManagingCommitteePage } from '../pages/ManagingCommitteePage'
 import { PhotoGalleryPage } from '../pages/PhotoGalleryPage'
 import { PortalSectionPage } from '../pages/PortalSectionPage'
 
@@ -23,8 +24,12 @@ export const router = createBrowserRouter([
             { path: 'about-us/by-laws', Component: PortalSectionPage },
             { path: 'about-us/citizen-charter', Component: PortalSectionPage },
 
-            // Managing Committee
-            { path: 'managing-committee/list', Component: PortalSectionPage },
+            // Managing Committee (Full-width, no sidebar)
+            {
+                path: 'managing-committee/list',
+                Component: ManagingCommitteePage,
+                handle: { hideSidebar: true },
+            },
 
             // Officers List
             { path: 'officers/head-office', Component: PortalSectionPage },

@@ -2,10 +2,10 @@ import type { PortalAssets } from '../types'
 
 export const PORTAL_ASSETS: PortalAssets = {
     heroSlides: [
-        '/images/hero-1.jpeg',
-        '/images/hero-2.jpeg',
-        '/images/hero-3.jpeg',
-        '/images/hero-4.jpeg',
+        '/images/slider/hero-1.jpeg',
+        '/images/slider/hero-2.jpeg',
+        '/images/slider/hero-3.jpeg',
+        '/images/slider/hero-4.jpeg',
     ],
     govLogo: '/images/logo.png',
     locationMap:
@@ -17,15 +17,15 @@ export const PORTAL_ASSETS: PortalAssets = {
     innovationBanner: '/images/e-directory.jpeg',
     hotlineBanner: '/images/service_link_4.png',
     officials: {
-        advisor: '/images/advisor.jpg', // replace with your actual path if used
-        minister: '/images/minister.png',
-        stateMinister: '/images/state-minister.jpeg',
-        secretary: '/images/secretary.jpeg',
-        registrar: '/images/registrar.jpeg',
-        jointRegistrar: '/images/abdul-wahed.jpeg',
-        chairman: '/images/rahela-zakir.jpg',
-        viceChairman: '/images/toufika-rashid.jpg',
-        officerInCharge: '/images/shahidul-islam.jpg',
+        advisor: '/images/officials/advisor.jpg', // replace with your actual path if used
+        minister: '/images/officials/minister.png',
+        stateMinister: '/images/officials/state-minister.jpeg',
+        secretary: '/images/officials/secretary.jpeg',
+        registrar: '/images/officials/registrar.jpeg',
+        jointRegistrar: '/images/officials/abdul-wahed.jpeg',
+        chairman: '/images/officials/rahela-zakir.jpg',
+        viceChairman: '/images/officials/toufika-rashid.jpg',
+        officerInCharge: '/images/officials/shahidul-islam.jpg',
     },
     serviceIcons: {
         about: '/images/services/about.png',

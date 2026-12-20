@@ -148,6 +148,7 @@ export interface PortalContent {
         technicalSupportLabel: string
     }
     photoGalleryPage: PhotoGalleryPageData
+    managingCommitteePage: ManagingCommitteePageData
 }
 
 export interface PortalAssets {
@@ -332,4 +333,39 @@ export interface PhotoLightboxModalProps {
     onClose: () => void
     onPrev: () => void
     onNext: () => void
+}
+
+export interface CommitteeMemberRow {
+    sl: string
+    name: string
+    designation: string
+    photoKey?: OfficialProfile['photoKey']
+}
+
+export interface OfficerInChargeInfo {
+    sectionTitle: string
+    nameLabel: string
+    name: string
+    designationLabel: string
+    designation: string
+    appointingAuthorityLabel: string
+    appointingAuthority: string
+    tenureLabel: string
+    tenure: string
+    photoKey?: OfficialProfile['photoKey']
+}
+
+export interface ManagingCommitteePageData {
+    pageTitle: string
+    contentTypeBadge: string
+    committeeSubtitle: string
+    tableHeaders: {
+        sl: string
+        name: string
+        designation: string
+        photo: string
+    }
+    photoPendingLabel: string
+    members: CommitteeMemberRow[]
+    officerInCharge: OfficerInChargeInfo
 }

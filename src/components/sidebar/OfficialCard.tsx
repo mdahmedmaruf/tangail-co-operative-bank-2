@@ -14,7 +14,7 @@ export function OfficialCard({ official }: OfficialCardProps) {
                 <img
                     src={PORTAL_ASSETS.officials[official.photoKey]}
                     alt={official.name}
-                    className='w-full max-w-47.5 aspect-[4/4.3] object-cover object-top'
+                    className='w-full  aspect-[4/4.3] object-cover object-top'
                 />
             </div>
 

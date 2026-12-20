@@ -592,6 +592,71 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             closeLabel: 'Close',
             clickNextHint: 'Click on the photo to view next',
         },
+        managingCommitteePage: {
+            pageTitle: 'Managing Committee',
+            contentTypeBadge: 'Content: Page',
+            committeeSubtitle:
+                'Managing Committee Elected on November 10, 2025',
+            tableHeaders: {
+                sl: 'Sl.',
+                name: 'Name',
+                designation: 'Designation',
+                photo: 'Photo',
+            },
+            photoPendingLabel: 'Pending',
+            members: [
+                {
+                    sl: '1',
+                    name: 'Rahela Zakir',
+                    designation: 'Chairman',
+                    photoKey: 'chairman',
+                },
+                {
+                    sl: '2',
+                    name: 'Toufika Rashid',
+                    designation: 'Vice-Chairman',
+                    photoKey: 'viceChairman',
+                },
+                {
+                    sl: '3',
+                    name: 'K. M. Touhidul Islam',
+                    designation: 'Director',
+                },
+                { sl: '4', name: 'Matiur Rahman', designation: 'Director' },
+                {
+                    sl: '5',
+                    name: 'Md. Ashraf Hossain Ansari',
+                    designation: 'Director',
+                },
+                {
+                    sl: '6',
+                    name: 'Syed Moniruzzaman',
+                    designation: 'Director',
+                },
+                {
+                    sl: '7',
+                    name: 'S. M. Farhadul Islam',
+                    designation: 'Director',
+                },
+                {
+                    sl: '8',
+                    name: 'Mst. Nilufa Yasmin Khanam',
+                    designation: 'Director',
+                },
+            ],
+            officerInCharge: {
+                sectionTitle: 'Officer-in-Charge',
+                nameLabel: 'Name',
+                name: 'Mr. Md. Shahidul Islam',
+                designationLabel: 'Designation',
+                designation: 'Inspector, District Cooperative Office, Tangail',
+                appointingAuthorityLabel: 'Appointing Authority',
+                appointingAuthority: 'Divisional Cooperative Office',
+                tenureLabel: 'Tenure',
+                tenure: 'From 15/01/2026 to Present',
+                photoKey: 'officerInCharge',
+            },
+        },
     },
 
     bn: {
@@ -1185,6 +1250,71 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             nextLabel: 'পরবর্তী ছবি',
             closeLabel: 'বন্ধ করুন',
             clickNextHint: 'পরবর্তী ছবি দেখতে ছবির উপর ক্লিক করুন',
+        },
+        managingCommitteePage: {
+            pageTitle: 'ব্যবস্থাপনা কমিটি',
+            contentTypeBadge: 'কনটেন্ট: পাতা',
+            committeeSubtitle:
+                '১০ নভেম্বর ২০২৫ খ্রিষ্টাব্দ তারিখে নির্বাচিত ব্যবস্থাপনা কমিটি',
+            tableHeaders: {
+                sl: 'ক্র.',
+                name: 'নাম',
+                designation: 'পদবী',
+                photo: 'ছবি',
+            },
+            photoPendingLabel: 'সংগ্রহ বাকি',
+            members: [
+                {
+                    sl: '১',
+                    name: 'রাহেলা জাকির',
+                    designation: 'সভাপতি',
+                    photoKey: 'chairman',
+                },
+                {
+                    sl: '২',
+                    name: 'তৌফিকা রশিদ',
+                    designation: 'সহ-সভাপতি',
+                    photoKey: 'viceChairman',
+                },
+                {
+                    sl: '৩',
+                    name: 'কে এম তৌহিদুল ইসলাম',
+                    designation: 'পরিচালক',
+                },
+                { sl: '৪', name: 'মতিউর রহমান', designation: 'পরিচালক' },
+                {
+                    sl: '৫',
+                    name: 'মোঃ আশরাফ হোসেন আনসারী',
+                    designation: 'পরিচালক',
+                },
+                {
+                    sl: '৬',
+                    name: 'সৈয়দ মনিরুজ্জামান',
+                    designation: 'পরিচালক',
+                },
+                {
+                    sl: '৭',
+                    name: 'এস এম ফরহাদুল ইসলাম',
+                    designation: 'পরিচালক',
+                },
+                {
+                    sl: '৮',
+                    name: 'মোসাঃ নিলুফা ইয়াসমিন খানম',
+                    designation: 'পরিচালক',
+                },
+            ],
+            officerInCharge: {
+                sectionTitle: 'ভারপ্রাপ্ত কর্মকর্তা',
+                nameLabel: 'নাম',
+                name: 'জনাব মোঃ শহীদুল ইসলাম',
+                designationLabel: 'পদবী',
+                designation: 'পরিদর্শক, জেলা সমবায় কার্যালয়, টাঙ্গাইল',
+                appointingAuthorityLabel: 'নিয়োগকারী কর্তৃপক্ষ',
+                appointingAuthority: 'সমবায় বিভাগীয় কার্যালয়',
+                tenureLabel: 'দায়িত্বের মেয়াদ',
+                tenure: '১৫/০১/২০২৬ খ্রিষ্টাব্দ থেকে চলমান',
+                photoKey: 'officerInCharge',
+            },
         },
     },
 }
