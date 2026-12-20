@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: 'Noto Sans Bengali';
+    src: url('/fonts/NotoSansBengali.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif;
+    --color-primary-bg: #00a63e;
+    --color-primary-dark: #008532;
+}
+
+@layer base {
+    body {
+        font-family: 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif;
+    }
+}
+
+.portal-bg-pattern {
+    background-color: #ffffff;
+    background-image: url('/images/bg_main_july.gif');
+    background-repeat: repeat-y;
+    background-position: center top;
+    background-size: 1460px auto;
+}
