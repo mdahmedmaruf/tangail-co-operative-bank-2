@@ -1,4 +1,4 @@
-import { FaGlobe, FaSearch } from 'react-icons/fa'
+import { FaGlobe, FaPhoneAlt, FaSearch } from 'react-icons/fa'
 import type { TopUtilityBarProps } from '../../types'
 
 export function TopUtilityBar({
@@ -8,32 +8,17 @@ export function TopUtilityBar({
     return (
         <div className='bg-primary-dark text-white text-xs px-4 py-3'>
             <div className='flex flex-wrap items-center justify-between gap-2'>
-                {/* Left: Portal Title + Office Type Selector */}
-                <div className='flex flex-wrap items-center gap-2'>
-                    {/* <span className='font-medium tracking-wide whitespace-nowrap'>
-                        {content.portalTitle}
-                    </span> */}
-
-                    {/* <div className='hidden sm:flex items-center gap-1 ml-2'>
-                        <select
-                            aria-label={content.officeTypeLabel}
-                            className='bg-[#00522b] text-white text-[11px] px-2 py-0.5 rounded-sm border border-[#1a7f4e] focus:outline-none'
-                            defaultValue=''
-                        >
-                            <option value=''>{content.officeTypeLabel}</option>
-                            <option value='ministry'>
-                                Ministry / Division
-                            </option>
-                            <option value='directorate'>Directorate</option>
-                            <option value='district'>District</option>
-                        </select>
-                        <button
-                            type='button'
-                            className='bg-[#d9232d] hover:bg-[#b81c25] text-white text-[11px] font-medium px-2.5 py-0.5 rounded-sm transition-colors cursor-pointer'
-                        >
-                            {content.goButton}
-                        </button>
-                    </div> */}
+                {/* Left: Phone Number */}
+                <div className='flex items-center gap-2'>
+                    <a
+                        href={content.phoneHref}
+                        className='inline-flex items-center gap-1.5 font-medium tracking-wide text-white hover:text-white/85 transition-colors whitespace-nowrap'
+                    >
+                        <FaPhoneAlt className='w-3 h-3 shrink-0' />
+                        <span>
+                            {content.phoneLabel} {content.phoneDisplay}
+                        </span>
+                    </a>
                 </div>
 
                 {/* Right: Search Input + Language Toggle */}

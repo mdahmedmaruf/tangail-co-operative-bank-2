@@ -58,6 +58,7 @@ export interface OfficialProfile {
         | 'secretary'
         | 'registrar'
         | 'jointRegistrar'
+        | 'coOperativeOfficer'
         | 'chairman'
         | 'viceChairman'
         | 'officerInCharge'
@@ -87,6 +88,9 @@ export interface PortalContent {
         goButton: string
         searchPlaceholder: string
         langToggleLabel: string
+        phoneLabel: string
+        phoneDisplay: string
+        phoneHref: string
     }
     hero: {
         title: string

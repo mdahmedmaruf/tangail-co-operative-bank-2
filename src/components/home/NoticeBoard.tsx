@@ -1,5 +1,5 @@
 import { FaChevronRight } from 'react-icons/fa6'
-import { PiCalendarDots, PiFileText } from 'react-icons/pi'
+import { PiFileText } from 'react-icons/pi'
 import type { NoticeBoardProps } from '../../types'
 
 export function NoticeBoard({ noticeBoard, newsTicker }: NoticeBoardProps) {
@@ -26,10 +26,10 @@ export function NoticeBoard({ noticeBoard, newsTicker }: NoticeBoardProps) {
                                         {item.title}
                                     </p>
                                     <div className='flex items-center gap-2 text-sm text-gray-500'>
-                                        <span className='inline-flex items-center gap-1'>
+                                        {/* <span className='inline-flex items-center gap-1'>
                                             <PiCalendarDots className='w-4 h-4 text-[#404040]' />
                                             {item.date}
-                                        </span>
+                                        </span> */}
                                         {item.tag && (
                                             <span className='bg-[#fff3cd] text-[#856404] border border-[#ffeeba] px-1.5 py-0.2 rounded-xs text-sm font-medium'>
                                                 {item.tag}

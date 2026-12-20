@@ -23,6 +23,7 @@ export const PORTAL_ASSETS: PortalAssets = {
         secretary: '/images/officials/secretary.jpeg',
         registrar: '/images/officials/registrar.jpeg',
         jointRegistrar: '/images/officials/abdul-wahed.jpeg',
+        coOperativeOfficer: '/images/officials/iftekhar.jpeg',
         chairman: '/images/officials/rahela-zakir.jpg',
         viceChairman: '/images/officials/toufika-rashid.jpg',
         officerInCharge: '/images/officials/shahidul-islam.jpg',

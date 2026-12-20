@@ -24,7 +24,7 @@ export function RootLayout() {
     const outletContext: PortalOutletContext = { language, content }
 
     return (
-        <div className='min-h-screen portal-bg-pattern'>
+        <div className='min-h-screen'>
             <div className='max-w-255 mx-auto bg-white'>
                 <TopUtilityBar
                     language={language}
