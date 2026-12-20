@@ -145,6 +145,12 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 path: '/video-documentary',
                 hasDropdown: false,
             },
+            {
+                id: 'photo-gallery',
+                label: 'Photo Gallery',
+                path: '/photo-gallery',
+                hasDropdown: false,
+            },
         ],
         noticeBoard: {
             title: 'Notice Board',
@@ -564,6 +570,17 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 'Planning and Implementation: Cabinet Division, a2i, BCC, DOICT, BASIS',
             technicalSupportLabel: 'Technical Support',
         },
+        photoGalleryPage: {
+            pageTitle: 'Photo Gallery',
+            subtitle:
+                'Moments from meetings, receptions, and activities of Tangail Central Co-operative Bank Ltd.',
+            contentTypeBadge: 'Content: Gallery',
+            totalPhotosLabel: 'Total Photos',
+            previousLabel: 'Previous photo',
+            nextLabel: 'Next photo',
+            closeLabel: 'Close',
+            clickNextHint: 'Click on the photo to view next',
+        },
     },
 
     bn: {
@@ -707,6 +724,12 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 id: 'video-documentary',
                 label: 'ভিডিও ডকুমেন্টরী',
                 path: '/video-documentary',
+                hasDropdown: false,
+            },
+            {
+                id: 'photo-gallery',
+                label: 'ফটোগ্যালারি',
+                path: '/photo-gallery',
                 hasDropdown: false,
             },
         ],
@@ -1129,6 +1152,17 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             plannedBy:
                 'পরিকল্পনা এবং বাস্তবায়ন: মন্ত্রিপরিষদ বিভাগ, এটুআই, বিসিসি, ডিওআইসিটি ও বেসিস।',
             technicalSupportLabel: 'কারিগরি সহায়তা',
+        },
+        photoGalleryPage: {
+            pageTitle: 'ফটোগ্যালারি',
+            subtitle:
+                'টাঙ্গাইল কেন্দ্রীয় সমবায় ব্যাংক লিঃ-এর বিভিন্ন সভা, সংবর্ধনা ও কার্যক্রমের স্থিরচিত্র।',
+            contentTypeBadge: 'কনটেন্ট: গ্যালারি',
+            totalPhotosLabel: 'মোট ছবি',
+            previousLabel: 'পূর্ববর্তী ছবি',
+            nextLabel: 'পরবর্তী ছবি',
+            closeLabel: 'বন্ধ করুন',
+            clickNextHint: 'পরবর্তী ছবি দেখতে ছবির উপর ক্লিক করুন',
         },
     },
 }

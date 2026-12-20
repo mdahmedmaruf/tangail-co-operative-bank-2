@@ -146,6 +146,7 @@ export interface PortalContent {
         plannedBy: string
         technicalSupportLabel: string
     }
+    photoGalleryPage: PhotoGalleryPageData
 }
 
 export interface PortalAssets {
@@ -297,4 +298,37 @@ export interface ContactPageData {
     row: ContactTableRow
     embedUrl: string
     mapUrl: string
+}
+
+export interface GalleryPhoto {
+    id: string
+    src: string
+    caption: {
+        bn: string
+        en: string
+    }
+}
+
+export interface PhotoGalleryPageData {
+    pageTitle: string
+    subtitle: string
+    contentTypeBadge: string
+    totalPhotosLabel: string
+    previousLabel: string
+    nextLabel: string
+    closeLabel: string
+    clickNextHint: string
+}
+
+export interface PhotoLightboxModalProps {
+    photos: GalleryPhoto[]
+    currentIndex: number
+    language: Language
+    labels: Pick<
+        PhotoGalleryPageData,
+        'previousLabel' | 'nextLabel' | 'closeLabel' | 'clickNextHint'
+    >
+    onClose: () => void
+    onPrev: () => void
+    onNext: () => void
 }

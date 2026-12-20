@@ -194,7 +194,7 @@ export function ContactPage() {
             </div>
 
             {/* Full-Width Embedded Google Map */}
-            <div className='w-full h-[480px] sm:h-[560px] border border-gray-300 overflow-hidden'>
+            <div className='w-full h-120 sm:h-140 border border-gray-300 overflow-hidden'>
                 <iframe
                     src={contactPage.embedUrl}
                     title={contactPage.pageTitle}

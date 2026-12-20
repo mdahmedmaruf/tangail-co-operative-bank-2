@@ -3,6 +3,7 @@ import { RootLayout } from '../layouts/RootLayout'
 import { AboutPage } from '../pages/AboutPage'
 import { ContactPage } from '../pages/ContactPage'
 import { HomePage } from '../pages/HomePage'
+import { PhotoGalleryPage } from '../pages/PhotoGalleryPage'
 import { PortalSectionPage } from '../pages/PortalSectionPage'
 
 export const router = createBrowserRouter([
@@ -49,6 +50,13 @@ export const router = createBrowserRouter([
 
             // Video Documentary
             { path: 'video-documentary', Component: PortalSectionPage },
+
+            // Photo Gallery (Full-width, no sidebar)
+            {
+                path: 'photo-gallery',
+                Component: PhotoGalleryPage,
+                handle: { hideSidebar: true },
+            },
         ],
     },
 ])
