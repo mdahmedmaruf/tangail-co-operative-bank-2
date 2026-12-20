@@ -33,7 +33,9 @@ export default function App() {
                 <HeroBanner language={language} content={content.hero} />
                 <Navbar
                     navItems={content.navItems}
-                    actionLabel={content.navActionLabel}
+                    moreLabel={content.navMoreLabel}
+                    lessLabel={content.navLessLabel}
+                    initialVisibleCount={content.navInitialVisibleCount}
                 />
 
                 {/* 73% / 27% National Portal Two-Column Layout */}
