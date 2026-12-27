@@ -1,5 +1,10 @@
-import { useState } from 'react'
-import { Outlet, useMatches } from 'react-router'
+import { useEffect, useState } from 'react'
+import {
+    Outlet,
+    ScrollRestoration,
+    useLocation,
+    useMatches,
+} from 'react-router'
 import { Footer } from '../components/layout/Footer'
 import { HeroBanner } from '../components/layout/HeroBanner'
 import { Navbar } from '../components/layout/Navbar'
@@ -12,6 +17,11 @@ export function RootLayout() {
     const [language, setLanguage] = useState<Language>('bn')
     const content = PORTAL_CONTENT[language]
     const matches = useMatches()
+    const { pathname } = useLocation()
+
+    useEffect(() => {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+    }, [pathname])
 
     const hideSidebar = matches.some(
         (match) => (match.handle as RouteHandle | undefined)?.hideSidebar,
@@ -61,6 +71,7 @@ export function RootLayout() {
                 </main>
 
                 <Footer language={language} footer={content.footer} />
+                <ScrollRestoration />
             </div>
         </div>
     )
