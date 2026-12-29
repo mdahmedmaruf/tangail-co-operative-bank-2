@@ -132,7 +132,7 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
             },
             {
                 id: 'contact-us',
-                label: 'Contruct Us',
+                label: 'Contact Us',
                 path: '/contact-us',
                 hasDropdown: true,
                 children: [
@@ -195,9 +195,12 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 iconName: 'about',
                 links: [
                     { label: 'About us', href: '/about-us/overview' },
-                    { label: 'organogram', href: '#' },
-                    { label: "Officer's List", href: '#' },
-                    { label: 'contents/staff-profiles', href: '#' },
+                    { label: 'organogram', href: '/about-us/organogram' },
+                    { label: "Officer's List", href: '/officers/head-office' },
+                    {
+                        label: 'contents/staff-profiles',
+                        href: '/managing-committee/list',
+                    },
                 ],
             },
             {
@@ -669,6 +672,117 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 photoKey: 'officerInCharge',
             },
         },
+        organogramPage: {
+            pageTitle: 'Organogram',
+            contentTypeBadge: 'Content: Page',
+            subtitle:
+                'Organizational Structure of Tangail Central Co-operative Bank Ltd.',
+            imageSrc: '/images/organogram/organogram-en.jpg',
+            imageAlt:
+                'Tangail Central Co-operative Bank Ltd. — Organizational Structure',
+            zoomHint: 'Click on the chart to view full size',
+            downloadLabel: 'Download',
+            closeLabel: 'Close',
+        },
+        officersHeadOfficePage: {
+            pageTitle: 'List of Officers & Staff',
+            contentTypeBadge: 'Content: Page',
+            subtitle: 'Tangail Central Co-operative Bank Ltd. — Head Office',
+            tableHeaders: {
+                sl: 'Sl.',
+                name: 'Name',
+                designation: 'Designation',
+            },
+            vacantBadgeLabel: 'Vacant',
+            rows: [
+                { sl: '1', name: 'Rahela Zakir', designation: 'Chairman' },
+                {
+                    sl: '2',
+                    name: 'Toufika Rashid',
+                    designation: 'Vice-Chairman',
+                },
+                {
+                    sl: '3',
+                    name: 'Board of Directors',
+                    designation: '',
+                    isGroupHeader: true,
+                },
+                {
+                    sl: 'a)',
+                    name: 'Touhidul Islam',
+                    designation: 'Director',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'b)',
+                    name: 'Md. Matiar Rahman',
+                    designation: 'Director',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'c)',
+                    name: 'Ashraf Hossain Ansari',
+                    designation: 'Director',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'd)',
+                    name: 'Syed Moniruzzaman',
+                    designation: 'Director',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'e)',
+                    name: 'S. M. Farhadul Islam',
+                    designation: 'Director',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'f)',
+                    name: 'Nilufa Yasmin Khanam',
+                    designation: 'Director',
+                    isSubItem: true,
+                },
+                {
+                    sl: '4',
+                    name: 'Md. Shahidul Islam',
+                    designation: 'Executive Officer / Officer-in-Charge',
+                },
+                {
+                    sl: '5',
+                    name: 'Vacant',
+                    designation: 'Manager',
+                    isVacant: true,
+                },
+                {
+                    sl: '6',
+                    name: 'Vacant',
+                    designation: 'Assistant Manager',
+                    isVacant: true,
+                },
+                {
+                    sl: '7',
+                    name: 'Md. Shafiqul Islam',
+                    designation: 'Accounts Officer',
+                },
+                {
+                    sl: '8',
+                    name: 'Vacant',
+                    designation: 'Assistant Accounts Officer',
+                    isVacant: true,
+                },
+                {
+                    sl: '9',
+                    name: 'Md. Abdul Halim Khan',
+                    designation: 'Peon',
+                },
+                {
+                    sl: '10',
+                    name: 'Biswajit Chandra De',
+                    designation: 'Night Guard',
+                },
+            ],
+        },
     },
 
     bn: {
@@ -864,9 +978,12 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 iconName: 'about',
                 links: [
                     { label: 'আমাদের সম্পর্কিত', href: '/about-us/overview' },
-                    { label: 'সাংগঠনিক কাঠামো', href: '#' },
-                    { label: 'কর্মকর্তাবৃন্দ', href: '#' },
-                    { label: 'কর্মচারীবৃন্দ', href: '#' },
+                    { label: 'সাংগঠনিক কাঠামো', href: '/about-us/organogram' },
+                    { label: 'কর্মকর্তাবৃন্দ', href: '/officers/head-office' },
+                    {
+                        label: 'কর্মচারীবৃন্দ',
+                        href: '/managing-committee/list',
+                    },
                 ],
             },
             {
@@ -1337,6 +1454,113 @@ export const PORTAL_CONTENT: Record<Language, PortalContent> = {
                 tenure: '১৫/০১/২০২৬ খ্রিষ্টাব্দ থেকে চলমান',
                 photoKey: 'officerInCharge',
             },
+        },
+        organogramPage: {
+            pageTitle: 'সাংগঠনিক কাঠামো',
+            contentTypeBadge: 'কনটেন্ট: পাতা',
+            subtitle:
+                'টাঙ্গাইল কেন্দ্রীয় সমবায় ব্যাংক লিঃ-এর সাংগঠনিক কাঠামো',
+            imageSrc: '/images/organogram/organogram-bn.jpg',
+            imageAlt: 'টাঙ্গাইল কেন্দ্রীয় সমবায় ব্যাংক লিঃ — সাংগঠনিক কাঠামো',
+            zoomHint: 'বড় করে দেখতে ছবির উপর ক্লিক করুন',
+            downloadLabel: 'ডাউনলোড করুন',
+            closeLabel: 'বন্ধ করুন',
+        },
+        officersHeadOfficePage: {
+            pageTitle: 'কর্মকর্তা ও কর্মচারীবৃন্দের তালিকা',
+            contentTypeBadge: 'কনটেন্ট: পাতা',
+            subtitle:
+                'টাঙ্গাইল কেন্দ্রীয় সমবায় ব্যাংক লিঃ — প্রধান কার্যালয়',
+            tableHeaders: {
+                sl: 'ক্র.',
+                name: 'নাম',
+                designation: 'পদবী',
+            },
+            vacantBadgeLabel: 'শূন্যপদ',
+            rows: [
+                { sl: '১', name: 'রাহেলা জাকির', designation: 'সভাপতি' },
+                { sl: '২', name: 'তৌফিকা রশিদ', designation: 'সহ-সভাপতি' },
+                {
+                    sl: '৩',
+                    name: 'পরিচালনা পর্ষদ',
+                    designation: '',
+                    isGroupHeader: true,
+                },
+                {
+                    sl: 'ক)',
+                    name: 'তৌহিদুল ইসলাম',
+                    designation: 'পরিচালক',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'খ)',
+                    name: 'মোঃ মতিয়ার রহমান',
+                    designation: 'পরিচালক',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'গ)',
+                    name: 'আশরাফ হোসেন আনসারী',
+                    designation: 'পরিচালক',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'ঘ)',
+                    name: 'সৈয়দ মনিরুজ্জামান',
+                    designation: 'পরিচালক',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'ঙ)',
+                    name: 'এস এম ফরহাদুল ইসলাম',
+                    designation: 'পরিচালক',
+                    isSubItem: true,
+                },
+                {
+                    sl: 'চ)',
+                    name: 'নিলুফা ইয়াসমিন খানম',
+                    designation: 'পরিচালক',
+                    isSubItem: true,
+                },
+                {
+                    sl: '৪',
+                    name: 'মোঃ শহীদুল ইসলাম',
+                    designation: 'নির্বাহী কর্মকর্তা / ভারপ্রাপ্ত কর্মকর্তা',
+                },
+                {
+                    sl: '৫',
+                    name: 'শূন্যপদ',
+                    designation: 'ব্যবস্থাপক',
+                    isVacant: true,
+                },
+                {
+                    sl: '৬',
+                    name: 'শূন্যপদ',
+                    designation: 'সহকারী ব্যবস্থাপক',
+                    isVacant: true,
+                },
+                {
+                    sl: '৭',
+                    name: 'মোঃ শফিকুল ইসলাম',
+                    designation: 'হিসাব রক্ষণ কর্মকর্তা',
+                },
+                {
+                    sl: '৮',
+                    name: 'শূন্যপদ',
+                    designation: 'সহকারী হিসাব রক্ষণ কর্মকর্তা',
+                    isVacant: true,
+                },
+                {
+                    sl: '৯',
+                    name: 'মোঃ আব্দুল হালিম খান',
+                    designation: 'পিয়ন',
+                },
+                {
+                    sl: '১০',
+                    name: 'বিশ্বজিৎ চন্দ্র দে',
+                    designation: 'নৈশ প্রহরী',
+                },
+            ],
         },
     },
 }

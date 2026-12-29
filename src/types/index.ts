@@ -154,6 +154,8 @@ export interface PortalContent {
     }
     photoGalleryPage: PhotoGalleryPageData
     managingCommitteePage: ManagingCommitteePageData
+    organogramPage: OrganogramPageData
+    officersHeadOfficePage: OfficersHeadOfficePageData
 }
 
 export interface PortalAssets {
@@ -373,4 +375,37 @@ export interface ManagingCommitteePageData {
     photoPendingLabel: string
     members: CommitteeMemberRow[]
     officerInCharge: OfficerInChargeInfo
+}
+
+export interface OrganogramPageData {
+    pageTitle: string
+    contentTypeBadge: string
+    subtitle: string
+    imageSrc: string
+    imageAlt: string
+    zoomHint: string
+    downloadLabel: string
+    closeLabel: string
+}
+
+export interface OfficerStaffRow {
+    sl: string
+    name: string
+    designation: string
+    isVacant?: boolean
+    isGroupHeader?: boolean
+    isSubItem?: boolean
+}
+
+export interface OfficersHeadOfficePageData {
+    pageTitle: string
+    contentTypeBadge: string
+    subtitle: string
+    tableHeaders: {
+        sl: string
+        name: string
+        designation: string
+    }
+    vacantBadgeLabel: string
+    rows: OfficerStaffRow[]
 }

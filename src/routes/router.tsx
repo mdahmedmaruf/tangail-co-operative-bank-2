@@ -4,6 +4,8 @@ import { AboutPage } from '../pages/AboutPage'
 import { ContactPage } from '../pages/ContactPage'
 import { HomePage } from '../pages/HomePage'
 import { ManagingCommitteePage } from '../pages/ManagingCommitteePage'
+import { OfficersHeadOfficePage } from '../pages/OfficersHeadOfficePage'
+import { OrganogramPage } from '../pages/OrganogramPage'
 import { PhotoGalleryPage } from '../pages/PhotoGalleryPage'
 import { PortalSectionPage } from '../pages/PortalSectionPage'
 
@@ -20,7 +22,7 @@ export const router = createBrowserRouter([
                 Component: AboutPage,
                 handle: { hideSidebar: true },
             },
-            { path: 'about-us/organogram', Component: PortalSectionPage },
+            { path: 'about-us/organogram', Component: OrganogramPage },
             { path: 'about-us/by-laws', Component: PortalSectionPage },
             { path: 'about-us/citizen-charter', Component: PortalSectionPage },
 
@@ -32,7 +34,7 @@ export const router = createBrowserRouter([
             },
 
             // Officers List
-            { path: 'officers/head-office', Component: PortalSectionPage },
+            { path: 'officers/head-office', Component: OfficersHeadOfficePage },
             { path: 'officers/field-level', Component: PortalSectionPage },
             { path: 'officers/focal-points', Component: PortalSectionPage },
 
